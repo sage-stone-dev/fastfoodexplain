@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fastfoodexplain.vercel.app/sitemap.xml
